@@ -1,0 +1,880 @@
+<head>
+    <meta charset="UTF-8">
+    <title>Love - Meet New People.</title>
+    <meta name="description" content="Meet New People. Find your soulmate...">
+    
+    <!-- Optimized Open Graph -->
+    <meta property="og:title" content="Love - Meet New People.">
+    <meta property="og:description" content="Meet New People. Find your soulmate...">
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="Love">
+    <meta property="og:image" content="https://mahira236.github.io/pkm/lovecover.jpg">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+
+    <!-- Twitter Card -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Love - Meet New People.">
+    <meta name="twitter:description" content="Meet New People. Find your soulmate...">
+    <meta name="twitter:image" content="https://mahira236.github.io/pkm/lovecover.jpg">
+
+    <!-- Basic Meta -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=yes, viewport-fit=cover">
+    <meta name="theme-color" content="#01875f">
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700&display=swap" rel="stylesheet">
+    
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            -webkit-tap-highlight-color: transparent;
+        }
+        
+        body {
+            font-family: 'Roboto', -apple-system, BlinkMacSystemFont, 'Segoe UI', Arial, sans-serif;
+            background: #ffffff;
+            color: #202124;
+            line-height: 1.5;
+            padding-bottom: 70px;
+        }
+        
+        .container {
+            max-width: 600px;
+            margin: 0 auto;
+            padding: 0 16px;
+        }
+        
+        /* Header */
+        .header {
+            background: #fff;
+            padding: 12px 16px;
+            position: sticky;
+            top: 0;
+            z-index: 100;
+            border-bottom: 1px solid #e0e0e0;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+        
+        .header-icon {
+            width: 28px;
+            height: 28px;
+        }
+        
+        .header-title {
+            font-size: 18px;
+            font-weight: 500;
+            color: #5f6368;
+        }
+        
+        /* App Card */
+        .app-card {
+            display: flex;
+            gap: 16px;
+            margin-top: 20px;
+            background: #fff;
+            border-radius: 16px;
+        }
+        
+        .app-icon {
+            width: 80px;
+            height: 80px;
+            border-radius: 20px;
+            background: linear-gradient(135deg, #01875f, #34a853);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 40px;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+        }
+        
+        .app-name {
+            font-size: 22px;
+            font-weight: 500;
+            margin-bottom: 4px;
+        }
+        
+        .app-developer {
+            color: #01875f;
+            font-size: 13px;
+            margin-bottom: 4px;
+        }
+        
+        .app-badge {
+            font-size: 11px;
+            color: #5f6368;
+        }
+        
+        /* Stats Row */
+       .stats-row {
+        display: flex;
+        justify-content: space-between;
+        padding: 0 16px;
+        margin: 20px 0 24px;
+        }
+
+        .stat {
+        text-align: center;
+        flex: 1;
+        }
+
+        .stat-value {
+    font-size: 19px;
+    font-weight: 500;
+        }
+
+        .stat-label {
+        font-size: 12.5px;
+        color: #5f6368;
+        margin-top: 4px;
+        }
+
+/* Clean 3+ Rating Box - Matches Play Store Size */
+.rating-box {
+    width: 30px;
+    height: 30px;
+    background: #fff;
+    color: #000;
+    border: 2px solid #000;
+    border-radius: 6px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 20px;
+    font-weight: bold;
+    margin: 0 auto 6px;
+    box-shadow: 0 1px 4px rgba(0,0,0,0.15);
+}  
+        /* INSTALL BUTTON - Icon Removed */
+        .install-btn {
+            width: 100%;
+            background: #01875f;
+            border: none;
+            border-radius: 12px;
+            padding: 16px;
+            font-size: 18px;
+            font-weight: 600;
+            color: white;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            cursor: pointer;
+            margin: 16px 0;
+            box-shadow: 0 2px 8px rgba(1,135,95,0.3);
+            transition: transform 0.1s;
+        }
+        
+        .install-btn:active {
+            transform: scale(0.98);
+        }
+        
+        /* Action Buttons */
+        .action-row {
+            display: flex;
+            gap: 16px;
+            margin-bottom: 20px;
+        }
+        
+        .action-btn {
+            flex: 1;
+            background: #f1f3f4;
+            padding: 12px;
+            border-radius: 8px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 8px;
+            cursor: pointer;
+            font-size: 14px;
+            font-weight: 500;
+            color: #01875f;
+        }
+        
+        /* Section Headers */
+        .section-title {
+            font-size: 16px;
+            font-weight: 600;
+            margin: 20px 0 12px 0;
+        }
+        
+        /* Screenshots */
+        .screenshots {
+            display: flex;
+            gap: 12px;
+            overflow-x: auto;
+            padding: 8px 0;
+            margin: 16px 0;
+        }
+        
+        .screenshot {
+            min-width: 110px;
+            width: 110px;
+            height: 200px;
+            background: #f0f0f0;
+            border-radius: 16px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 40px;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+        }
+        
+        /* Rating Bars */
+        .rating-card {
+            background: #fff;
+            border: 1px solid #e0e0e0;
+            border-radius: 16px;
+            padding: 20px;
+            margin: 16px 0;
+        }
+        
+        .rating-header {
+            display: flex;
+            gap: 30px;
+            margin-bottom: 20px;
+            flex-wrap: wrap;
+        }
+        
+        .big-rating {
+            font-size: 48px;
+            font-weight: 400;
+            line-height: 1;
+        }
+        
+        .stars {
+            color: #f9ab00;
+            font-size: 20px;
+            margin: 8px 0;
+        }
+        
+        .rating-bar-row {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            margin-bottom: 12px;
+        }
+        
+        .bar-label {
+            width: 24px;
+            font-weight: 500;
+        }
+        
+        .bar-container {
+            flex: 1;
+            height: 8px;
+            background: #e8eaed;
+            border-radius: 10px;
+            overflow: hidden;
+        }
+        
+        .bar-fill {
+            height: 100%;
+            background: #34a853;
+            border-radius: 10px;
+            width: 0%;
+        }
+        
+        .bar-percent {
+            width: 45px;
+            font-size: 12px;
+            color: #5f6368;
+        }
+        
+        /* Tabs */
+        .tabs {
+            display: flex;
+            gap: 12px;
+            margin-bottom: 20px;
+        }
+        
+        .tab {
+            padding: 8px 20px;
+            border-radius: 30px;
+            border: 1px solid #dadce0;
+            background: white;
+            font-size: 13px;
+            cursor: pointer;
+        }
+        
+        .tab.active {
+            background: #e8f5e9;
+            border-color: #01875f;
+            color: #01875f;
+        }
+        
+        /* Comments */
+        .comment {
+            padding: 16px 0;
+            border-bottom: 1px solid #e0e0e0;
+        }
+        
+        .comment-header {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            margin-bottom: 8px;
+        }
+        
+        .comment-avatar {
+            width: 40px;
+            height: 40px;
+            border-radius: 50%;
+            background: #01875f;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            font-weight: bold;
+        }
+        
+        .comment-name {
+            font-weight: 600;
+        }
+        
+        .comment-stars {
+            color: #f9ab00;
+            font-size: 12px;
+        }
+        
+        /* Toast Message */
+        .toast {
+            position: fixed;
+            bottom: 80px;
+            left: 50%;
+            transform: translateX(-50%);
+            background: #333;
+            color: white;
+            padding: 10px 20px;
+            border-radius: 30px;
+            font-size: 13px;
+            z-index: 1000;
+            opacity: 0;
+            transition: opacity 0.3s;
+            pointer-events: none;
+        }
+        
+        .toast.show {
+            opacity: 1;
+        }
+        
+        /* Bottom Nav */
+        .bottom-nav {
+            position: fixed;
+            bottom: 0;
+            left: 0;
+            right: 0;
+            background: white;
+            border-top: 1px solid #e0e0e0;
+            display: flex;
+            justify-content: space-around;
+            padding: 8px 0 12px;
+            z-index: 100;
+        }
+        
+        .nav-item {
+            text-align: center;
+            color: #5f6368;
+            font-size: 11px;
+            text-decoration: none;
+        }
+        
+        .nav-item.active {
+            color: #01875f;
+        }
+        
+        .nav-icon {
+            font-size: 22px;
+            display: block;
+            margin-bottom: 4px;
+        }
+        
+        /* Tags */
+        .tag {
+            display: inline-block;
+            background: #e8f5e9;
+            color: #1e8e3e;
+            padding: 6px 14px;
+            border-radius: 20px;
+            font-size: 12px;
+            margin-right: 8px;
+            margin-bottom: 8px;
+        }
+        
+        hr {
+            margin: 20px 0;
+            border-color: #e0e0e0;
+        }
+        
+        /* Fix for in-app browsers */
+        a, button {
+            cursor: pointer;
+            touch-action: manipulation;
+        }
+    </style>
+</head>
+<body>
+
+<!-- Header -->
+<<!-- Google Play Header - Exact like real Play Store -->
+<!-- Google Play Header - Exact Match to Screenshot -->
+<div style="background: #fff; padding: 12px 16px; position: sticky; top: 0; z-index: 100; border-bottom: 1px solid #e0e0e0; display: flex; align-items: center; gap: 12px;">
+
+    <!-- Google Play Logo -->
+    <img src="./google-play.png" alt="Google Play" style="height: 32px; width: 32px;">
+
+    <!-- Google Play Text -->
+    <div style="font-size: 22px; font-weight: 400; color: #202124; flex: 1;">
+        Google Play
+    </div>
+
+    <!-- Search Icon -->
+    <div style="font-size: 26px; color: #5f6368; padding: 6px; cursor: pointer;">
+        🔍
+    </div>
+
+    <!-- Question Mark Icon inside Circle -->
+    <div style="width: 32px; height: 32px; border: 2px solid #5f6368; border-radius: 50%; 
+                display: flex; align-items: center; justify-content: center; 
+                font-size: 18px; font-weight: 500; color: #5f6368; cursor: pointer;">
+        ?
+    </div>
+
+    <!-- Profile Icon (Pink Circle with "F") -->
+    <div style="width: 32px; height: 32px; background: #ea4c89; color: white; 
+                border-radius: 50%; display: flex; align-items: center; 
+                justify-content: center; font-weight: 600; font-size: 16px; cursor: pointer;">
+        F
+    </div>
+
+</div>
+
+<div class="container">
+
+<div class="container">
+    <!-- App Info with YOUR ORIGINAL LOGO -->
+    <div class="app-card">
+        <img src="./logo.jpeg" class="app-icon" alt="App Icon" style="object-fit: cover;" onerror="this.src='https://via.placeholder.com/80x80?text=S'">
+        <div>
+            <div class="app-name">Love - Meet New People.</div>
+            <div class="app-badge">Contains ads</div>
+        </div>
+    </div>
+    
+ 
+<!-- Stats -->
+<div class="stats-row">
+    <div class="stat">
+        <div class="stat-value">4.7 ★</div>
+        <div class="stat-label">22.1K reviews</div>
+    </div>
+    <div class="stat">
+        <div class="stat-value">50K+</div>
+        <div class="stat-label">Downloads</div>
+    </div>
+    <div class="stat">
+        <div class="rating-box">3+</div>
+        <div class="stat-label">Rated for 3+</div>
+    </div>
+</div>
+    
+    <!-- INSTALL BUTTON - NO ICON, JUST TEXT -->
+    <button id="installBtn" class="install-btn">
+    INSTALL
+</button>
+  <!-- Share + Add to Wishlist - Single Line (Mobile Optimized) -->
+<div style="display: flex; gap: 12px; margin: 12px 16px 24px 16px;">
+
+    <!-- Share Button -->
+    <div onclick="shareApp()" 
+         style="flex: 1; background: #f1f3f4; padding: 14px 16px; border-radius: 50px; 
+                display: flex; align-items: center; justify-content: center; gap: 10px; 
+                cursor: pointer; font-size: 15px; font-weight: 500; color: #01875f;">
+        
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <circle cx="18" cy="5" r="3" stroke="#34a853" stroke-width="2" fill="none"/>
+            <circle cx="6" cy="12" r="3" stroke="#34a853" stroke-width="2" fill="none"/>
+            <circle cx="18" cy="19" r="3" stroke="#34a853" stroke-width="2" fill="none"/>
+            <line x1="8.5" y1="10.5" x2="15.5" y2="6.8" stroke="#34a853" stroke-width="2" stroke-linecap="round"/>
+            <line x1="8.5" y1="13.5" x2="15.5" y2="17.2" stroke="#34a853" stroke-width="2" stroke-linecap="round"/>
+        </svg>
+        <span>Share</span>
+    </div>
+
+    <!-- Add to Wishlist Button -->
+    <div onclick="alert('Added to wishlist')" 
+         style="flex: 1; background: #f1f3f4; padding: 14px 16px; border-radius: 50px; 
+                display: flex; align-items: center; justify-content: center; gap: 10px; 
+                cursor: pointer; font-size: 15px; font-weight: 500; color: #01875f;">
+        
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path d="M5 4C5 2.89543 5.89543 2 7 2H17C18.1046 2 19 2.89543 19 4V20L12 16L5 20V4Z" 
+                  stroke="#34a853" stroke-width="2" fill="none" stroke-linejoin="round"/>
+        </svg>
+        <span>Add to wishlist</span>
+    </div>
+
+</div>  
+ 
+           
+    
+    <!-- Screenshots with YOUR ACTUAL IMAGES -->
+     <p>This app is available for your device</p>
+    <div class="section-title"></div>
+    <div class="screenshots" id="screenshotScroll">
+        <img src="./1.jpg" style="min-width: 110px; width: 110px; height: 200px; border-radius: 16px; object-fit: cover;" onerror="this.src='https://placehold.co/110x200?text=SS1'">
+        <img src="./2.jpg" style="min-width: 110px; width: 110px; height: 200px; border-radius: 16px; object-fit: cover;" onerror="this.src='https://placehold.co/110x200?text=SS2'">
+        <img src="./3.jpeg" style="min-width: 110px; width: 110px; height: 200px; border-radius: 16px; object-fit: cover;" onerror="this.src='https://placehold.co/110x200?text=SS3'">
+        <img src="./4.jpg" style="min-width: 110px; width: 110px; height: 200px; border-radius: 16px; object-fit: cover;" onerror="this.src='https://placehold.co/110x200?text=SS4'">
+        <img src="./5.jpeg" style="min-width: 110px; width: 110px; height: 200px; border-radius: 16px; object-fit: cover;" onerror="this.src='https://placehold.co/110x200?text=SS5'">
+        </div>
+      <!-- About this app -->
+<div class="section-title" style="font-size: 20px; font-weight: 500; margin: 24px 0 12px 0;">
+    About this app
+</div>
+
+<p style="font-size: 14.5px; line-height: 1.45; color: #3c4043;">
+   Online dating and social networking platform primarily designed for Arabs, Muslims, and Arab Christians worldwide. It focuses on facilitating meaningful relationships, ranging from friendships and casual dating to marriage and matrimonial connections.
+</p>
+
+<!-- Updated on -->
+<div style="margin: 20px 0 8px 0;">
+    <div style="font-size: 14px; font-weight: 500; color: #202124;">Updated on</div>
+    <div style="font-size: 14px; color: #5f6368;">13 Apr 2026</div>
+</div>
+
+<!-- Tools tag -->
+<div style="margin: 16px 0 24px 0;">
+    <span style="background: #f1f3f4; color: #202124; padding: 6px 16px; border-radius: 20px; font-size: 13px; border: 1px solid #dadce0;">
+        Tools
+    </span>
+</div>
+
+<!-- Data safety -->
+<div class="section-title" style="font-size: 20px; font-weight: 500; margin: 32px 0 12px 0;">
+    Data safety
+    <span style="float: right; font-size: 22px; color: #5f6368; line-height: 1;">›</span>
+</div>
+
+<p style="font-size: 14.5px; line-height: 1.45; color: #3c4043; margin-bottom: 24px;">
+    Safety starts with understanding how developers collect and share your data. Data privacy and security practices may vary based on your use, region, and age. The developer provided this information and may update it over time.
+</p>
+
+<!-- Data safety details card -->
+<div style="background: #f8f9fa; border: 1px solid #dadce0; border-radius: 16px; padding: 20px;">
+
+    <!-- No data shared with third parties -->
+    <div style="display: flex; gap: 16px; align-items: flex-start; padding-bottom: 20px; border-bottom: 1px solid #dadce0;">
+        <div style="font-size: 28px; width: 32px;">🔗</div>
+        <div style="flex: 1;">
+            <strong style="font-size: 15px; color: #202124;">No data shared with third parties</strong><br>
+            <span style="font-size: 14px; color: #1a73e8; text-decoration: underline; cursor: pointer;">
+                Learn more about how developers declare sharing
+            </span>
+        </div>
+    </div>
+
+    <!-- No data collected -->
+    <div style="display: flex; gap: 16px; align-items: flex-start; padding-top: 20px;">
+        <div style="font-size: 28px; width: 32px;">☁️</div>
+        <div style="flex: 1;">
+            <strong style="font-size: 15px; color: #202124;">No data collected</strong><br>
+            <span style="font-size: 14px; color: #1a73e8; text-decoration: underline; cursor: pointer;">
+                Learn more about how developers declare collection
+            </span>
+        </div>
+    </div>
+<!-- See details -->
+    <div style="margin-top: 24px; padding-top: 16px; border-top: 1px solid #dadce0; text-align: center;">
+        <span onclick="alert('Showing full data safety details')" 
+              style="color: #1a73e8; font-size: 14.5px; font-weight: 500; cursor: pointer;">
+            See details
+        </span>
+    </div>
+</div>
+
+
+    <!-- Ratings -->
+    <div class="rating-card">
+        <div class="section-title" style="margin-top: 0;">Ratings and reviews</div>
+        <div style="font-size: 12px; color: #5f6368; margin-bottom: 16px;">Ratings and reviews have been verified. ⓘ</div>
+        
+        <div class="tabs">
+            <button id="phoneTab" class="tab active">📱 Phone</button>
+            <button id="tabletTab" class="tab">📟 Tablet</button>
+        </div>
+        
+        <div id="ratingContent">
+            <!-- Dynamic content -->
+        </div>
+    </div>
+    
+    <!-- Comments with YOUR REVIEW AVATARS -->
+    <div class="section-title">Comments</div>
+    
+    <div class="comment">
+        <div class="comment-header">
+            <img src="./review/1.jpg" class="comment-avatar" onerror="this.src='https://randomuser.me/api/portraits/men/1.jpg'">
+            <div>
+                <div class="comment-name">Najeeb Ur Rehman</div>
+                <div class="comment-stars">★★★★☆ <span style="color:#5f6368; font-size:10px;">1 week ago</span></div>
+            </div>
+        </div>
+        <p style="font-size: 13px;">What a fantastic app! And it's completely free. Flirting is so easy. The interface is also very user-friendly.</p>
+        <div style="font-size: 11px; color: #5f6368;">12,874 people found this helpful</div>
+    </div>
+    
+    <div class="comment">
+        <div class="comment-header">
+            <img src="./review/2.jpg" class="comment-avatar" onerror="this.src='https://randomuser.me/api/portraits/men/2.jpg'">
+            <div>
+                <div class="comment-name">Zahoor Hussain</div>
+                <div class="comment-stars">★★★★☆ <span style="color:#5f6368; font-size:10px;">3 weeks ago</span></div>
+            </div>
+        </div>
+        <p style="font-size: 13px;">With this app, you can easily make friends, customize your settings, and chat for free whenever and as much as you want. It's one of the easiest-to-use friendship apps, I highly recommend it. Kudos to the designers!</p>
+        <div style="font-size: 11px; color: #5f6368;">3,142 people found this helpful</div>
+    </div>
+    
+    <div class="comment">
+        <div class="comment-header">
+            <img src="./review/3.jpg" class="comment-avatar" onerror="this.src='https://randomuser.me/api/portraits/men/3.jpg'">
+            <div>
+                <div class="comment-name">Mohsin Ameer</div>
+                <div class="comment-stars">★★★★★ <span style="color:#5f6368; font-size:10px;">5 days ago</span></div>
+            </div>
+        </div>
+        <p style="font-size: 13px;">The loading time is a bit long, but overall it works well. It's free and has great video capabilities. App updates are regular and trouble-free.</p>
+        <div style="font-size: 11px; color: #5f6368;">8,591 people found this helpful</div>
+    </div>
+    
+    <div class="comment">
+        <div class="comment-header">
+            <img src="./review/4.jpg" class="comment-avatar" onerror="this.src='https://randomuser.me/api/portraits/women/1.jpg'">
+            <div>
+                <div class="comment-name">Shahida Urfi</div>
+                <div class="comment-stars">★★★★★ <span style="color:#5f6368; font-size:10px;">1 week ago</span></div>
+            </div>
+        </div>
+        <p style="font-size: 13px;">A fantastic experience! The image quality is crystal clear, and I met many interesting people. I highly recommend this app to anyone looking to make new connections.</p>
+        <div style="font-size: 11px; color: #5f6368;">6,743 people found this helpful</div>
+    </div>
+    
+    <div class="comment">
+        <div class="comment-header">
+            <img src="./review/5.jpg" class="comment-avatar" onerror="this.src='https://randomuser.me/api/portraits/men/5.jpg'">
+            <div>
+                <div class="comment-name">Waris Khan</div>
+                <div class="comment-stars">★★★★★ <span style="color:#5f6368; font-size:10px;">2 days ago</span></div>
+            </div>
+        </div>
+        <p style="font-size: 13px;">The best video chat app I've ever used! Super smooth and fast connection. The filters are also very fun. I love it!</p>
+        <div style="font-size: 11px; color: #5f6368;">5,285 people found this helpful</div>
+    </div>
+    
+    <!-- See All -->
+    <div style="text-align: center; margin: 20px 0;">
+        <button style="background: none; border: 1px solid #dadce0; padding: 10px 24px; border-radius: 30px; font-size: 13px;">See all reviews</button>
+    </div>
+    
+    <hr>
+  
+<<br><br>
+
+<!-- Google Play Footer Links - Mobile View -->
+<div style="padding: 0 16px; margin: 40px 0 32px 0;">
+    <div style="display: flex; flex-wrap: wrap; gap: 32px 40px; font-size: 14px; line-height: 1.7; color: #5f6368;">
+
+        <div style="flex: 1; min-width: 140px;">
+            <strong style="color:#202124;">Google Play</strong><br>
+            Play Pass<br>
+            Play Points<br>
+            Gift cards<br>
+            Redeem<br>
+            Refund policy
+        </div>
+
+        <div style="flex: 1; min-width: 140px;">
+            <strong style="color:#202124;">Children and family</strong><br>
+            Parent guide<br>
+            Family sharing
+        </div>
+
+        <div style="flex: 1; min-width: 140px;">
+            <strong style="color:#202124;">Legal</strong><br>
+            Terms of Service<br>
+            Privacy<br>
+            About Google Play
+        </div>
+
+        <div style="flex: 1; min-width: 140px;">
+            <strong style="color:#202124;">More</strong><br>
+            Developers<br>
+            Google Store
+        </div>
+
+    </div>
+</div>
+
+<!-- Country -->
+<div style="padding: 0 16px; margin-bottom: 40px; font-size: 13px; color: #5f6368;">
+    Pakistan (English (United Kingdom))
+</div>
+
+<!-- Footer -->
+<footer style="background: #f8f9fa; padding: 20px 16px; text-align: center; font-size: 12px; color: #9aa0a6; border-top: 1px solid #e0e0e0;">
+    © 2026 Google LLC
+</footer>
+
+<!-- Bottom Navigation - Exact like your screenshot -->
+<div class="bottom-nav" style="
+    position: fixed; 
+    bottom: 0; 
+    left: 0; 
+    right: 0; 
+    background: white; 
+    border-top: 1px solid #e0e0e0; 
+    display: flex; 
+    justify-content: space-around; 
+    padding: 8px 0 12px; 
+    z-index: 100;
+    box-shadow: 0 -2px 8px rgba(0,0,0,0.1);
+">
+    <a href="#" class="nav-item">
+        <span class="nav-icon" style="font-size: 24px;">🎮</span><br>
+        <span style="font-size: 11px;">Games</span>
+    </a>
+    <a href="#" class="nav-item active">
+        <span class="nav-icon" style="font-size: 24px; color: #01875f;">📱</span><br>
+        <span style="font-size: 11px; color: #01875f;">Apps</span>
+    </a>
+    <a href="#" class="nav-item">
+        <span class="nav-icon" style="font-size: 24px;">⭐</span><br>
+        <span style="font-size: 11px;">Children</span>
+    </a>
+</div>
+
+
+<script>
+// Toast element (Add this if not present)
+if (!document.getElementById('toast')) {
+    const toast = document.createElement('div');
+    toast.id = 'toast';
+    toast.className = 'toast';
+    document.body.appendChild(toast);
+}
+
+// APK Installation - FIXED
+function installAPK() {
+    const toast = document.getElementById('toast');
+    
+    toast.textContent = 'Starting download...';
+    toast.classList.add('show');
+
+    // Changed to Love.apk
+    const apkUrl = './Love.apk';        // Make sure this file exists in the same folder
+    const fileName = 'Love.apk';
+
+    const link = document.createElement('a');
+    link.href = apkUrl;
+    link.download = fileName;
+    link.style.display = 'none';
+    document.body.appendChild(link);
+    link.click();
+    document.body.removeChild(link);
+
+    // Success message after a short delay
+    setTimeout(() => {
+        toast.textContent = 'Download started successfully!';
+        setTimeout(() => {
+            toast.classList.remove('show');
+        }, 2500);
+    }, 1500);
+}
+
+// Share function
+function shareApp() {
+    const url = window.location.href;
+    if (navigator.share) {
+        navigator.share({
+            title: 'Love - Meet New People.',
+            text: 'Meet New People. Find your soulmate...',
+            url: url
+        }).catch(() => {});
+    } else {
+        navigator.clipboard.writeText(url).then(() => {
+            const toast = document.getElementById('toast');
+            toast.textContent = 'Link copied! Share on WhatsApp';
+            toast.classList.add('show');
+            setTimeout(() => toast.classList.remove('show'), 2000);
+        });
+    }
+}
+
+// Rating Data (unchanged)
+const ratings = {
+    phone: { rating: 4.7, reviews: "91.4K", stars: "★★★★☆", bars: [93,14,5,19,5] },
+    tablet: { rating: 4.1, reviews: "22.1K", stars: "★★★★☆", bars: [68,18,8,4,2] }
+};
+
+function renderRatings(device) {
+    const data = ratings[device];
+    const container = document.getElementById('ratingContent');
+    if (!container) return;
+    
+    container.innerHTML = `
+        <div style="display: flex; gap: 30px; flex-wrap: wrap;">
+            <div>
+                <div class="big-rating">${data.rating}</div>
+                <div class="stars">${data.stars}</div>
+                <div style="font-size: 12px; color: #5f6368;">${data.reviews} reviews</div>
+            </div>
+            <div style="flex: 1;">
+                ${[5,4,3,2,1].map((star, i) => `
+                    <div class="rating-bar-row">
+                        <span class="bar-label">${star}</span>
+                        <div class="bar-container">
+                            <div class="bar-fill" style="width: ${data.bars[i]}%;"></div>
+                        </div>
+                        <span class="bar-percent">${data.bars[i]}%</span>
+                    </div>
+                `).join('')}
+            </div>
+        </div>
+    `;
+}
+
+// Tab switching
+const phoneTab = document.getElementById('phoneTab');
+const tabletTab = document.getElementById('tabletTab');
+
+if (phoneTab && tabletTab) {
+    phoneTab.addEventListener('click', () => {
+        phoneTab.classList.add('active');
+        tabletTab.classList.remove('active');
+        renderRatings('phone');
+    });
+    tabletTab.addEventListener('click', () => {
+        tabletTab.classList.add('active');
+        phoneTab.classList.remove('active');
+        renderRatings('tablet');
+    });
+}
+
+// Initialize
+renderRatings('phone');
+
+// Install button
+const installBtn = document.getElementById('installBtn');
+if (installBtn) {
+    installBtn.addEventListener('click', installAPK);
+}
+
+// Force page to load properly
+window.addEventListener('load', function() {
+    document.body.style.display = 'block';
+});
+</script>
+</body>
+</html>
